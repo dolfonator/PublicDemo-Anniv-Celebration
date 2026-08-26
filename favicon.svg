@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Pearl">
+  <defs>
+    <radialGradient id="pearl" cx="35%" cy="28%">
+      <stop offset="0" stop-color="#fffdf8"/>
+      <stop offset=".42" stop-color="#f0e4d8"/>
+      <stop offset=".78" stop-color="#d4b5a4"/>
+      <stop offset="1" stop-color="#a87863"/>
+    </radialGradient>
+  </defs>
+  <circle cx="32" cy="32" r="26" fill="#f6f1e7"/>
+  <circle cx="32" cy="32" r="22" fill="url(#pearl)"/>
+</svg>

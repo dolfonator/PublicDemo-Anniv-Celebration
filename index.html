@@ -1,0 +1,301 @@
+<!doctype html>
+<!--
+THESIS: A public pearl-anniversary demo album for fictional characters Mira & Theo (1996–2026).
+OWN-WORLD: Ivory paper, oyster shadow, champagne metal, dense ink, restrained pearlescence, Cormorant/Manrope/EB Garamond.
+STORY: Guests enter openly, watch or browse the album, leave shared letters or memories, and know the wall may reset daily.
+FIRST VIEWPORT: Full-bleed hero, public demo disclosure, and three ways in — story, album, or letters.
+FORM: Editorial album with chapter rail plus archive, cinema, story, and letter surfaces. No login.
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow, noarchive">
+    <meta name="theme-color" content="#231c1d">
+    <meta name="description" content="Public portfolio demo of a pearl anniversary album. Fictional couple Mira & Theo; shared guest edits may reset daily.">
+    <title>Mira &amp; Theo · A Pearl Anniversary (Public Demo)</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="preload" as="image" href="/assets/images/hero.webp" fetchpriority="high">
+    <link rel="preload" as="audio" href="/assets/audio/first-light-particles.mp3" type="audio/mpeg">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="module" src="/assets/app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#album">Skip to the album</a>
+
+    <aside class="demo-banner" id="demo-banner" role="note" aria-label="Public demo disclosure">
+      <p class="demo-banner-badge">Public demo</p>
+      <p>
+        <strong>Fictional couple Mira &amp; Theo · pearl anniversary, 1996–2026.</strong>
+        Edits on this page are shared with every visitor and may be reset daily. Please use placeholders only — nothing private or identifying.
+      </p>
+    </aside>
+
+    <section class="overture" aria-labelledby="overture-title">
+      <img
+        class="overture-photo"
+        id="hero-photo"
+        src="/assets/images/hero.webp"
+        alt="Open oyster shell with a pearl and a champagne spoon on linen"
+        width="864"
+        height="1152"
+        fetchpriority="high"
+      >
+      <div class="overture-scrim" aria-hidden="true"></div>
+
+      <header class="overture-header">
+        <a class="wordmark" href="/" aria-label="Mira and Theo anniversary home">M <span>·</span> T</a>
+        <div class="overture-header-end">
+          <p>Public portfolio demo</p>
+        </div>
+      </header>
+
+      <div class="overture-copy">
+        <div class="overture-masthead">
+          <p class="eyebrow eyebrow--light">Mira &amp; Theo · Since 1996</p>
+          <h1 id="overture-title">Thirty <br>years</h1>
+        </div>
+        <p class="overture-line">Sit down, stay a while. It is all still here, every year of it.</p>
+        <div class="overture-actions">
+          <button class="ghost-button story-trigger" id="open-story-overture" type="button">Relive story <span aria-hidden="true">▸</span></button>
+          <button class="ghost-button cinema-trigger" type="button">Play album <span aria-hidden="true">▸</span></button>
+          <a class="ghost-button" href="#letters">Read letters</a>
+        </div>
+      </div>
+
+      <div class="overture-foot">
+        <p class="album-tally" id="album-tally">Loading the album…</p>
+      </div>
+    </section>
+
+    <div class="album" id="album">
+      <aside class="chapter-rail">
+        <div class="chapter-rail-inner">
+          <button type="button" class="eyebrow rail-home" id="rail-home" aria-label="Back to the top of the site">The album</button>
+          <nav class="chapter-nav" aria-label="Album chapters">
+            <a href="#story"><span aria-hidden="true">I</span>Story</a>
+            <a href="#gallery"><span aria-hidden="true">II</span>Photographs</a>
+            <a href="#letters"><span aria-hidden="true">III</span>Letters</a>
+          </nav>
+          <div class="chapter-rail-foot">
+            <button class="outline-button cinema-trigger" type="button">Play album <span aria-hidden="true">▸</span></button>
+            <figure class="rail-photo frame">
+              <img
+                id="secondary-photo"
+                src="/assets/images/secondary.webp"
+                alt="Two empty champagne coupe glasses touching rims on marble"
+                width="864"
+                height="1152"
+                loading="lazy"
+              >
+            </figure>
+            <p class="rail-note">Thirty years, held close.</p>
+          </div>
+        </div>
+      </aside>
+
+      <main class="album-main" id="main">
+        <section class="chapter story" id="story" aria-labelledby="story-title">
+          <div class="story-layout">
+            <div class="story-copy-block">
+              <p class="eyebrow">Chapter I · Five acts</p>
+              <h2 id="story-title">It&rsquo;s a Love Story</h2>
+              <p class="story-standfirst">Five short acts. A fictional pearl anniversary, told before the photographs.</p>
+              <button class="solid-button story-trigger" id="open-story" type="button">Relive them now <span aria-hidden="true">▸</span></button>
+            </div>
+            <figure class="story-portrait" id="story-portrait">
+              <img
+                src="/assets/images/story/act-1.webp"
+                alt="Illustrated keepsake from a fictional pearl anniversary story"
+                width="864"
+                height="1152"
+                loading="lazy"
+              >
+            </figure>
+          </div>
+        </section>
+
+        <section class="chapter" id="gallery" aria-labelledby="gallery-title">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Chapter II · Photographs</p>
+              <h2 id="gallery-title">Featured memories</h2>
+            </div>
+            <button class="outline-button" id="open-archive" type="button">Open the archive <span aria-hidden="true">↗</span></button>
+          </div>
+          <div class="featured-gallery" id="featured-gallery" aria-live="polite"></div>
+        </section>
+
+        <section class="chapter letters" id="letters" aria-labelledby="letters-title">
+          <div class="letters-layout">
+            <div class="letter-rail">
+              <p class="eyebrow">Chapter III</p>
+              <h2 id="letters-title">Letters to keep</h2>
+              <button class="outline-button" id="add-letter" type="button">Add a letter <span aria-hidden="true">+</span></button>
+            </div>
+            <div class="letter-preview">
+              <div class="letter-picker" id="letter-picker" role="group" aria-label="Choose a letter"></div>
+            </div>
+            <div id="letters-print" hidden></div>
+          </div>
+        </section>
+
+        <section class="toast" id="toast" aria-label="Anniversary dedication">
+          <p class="eyebrow eyebrow--light">A closing word</p>
+          <div class="toast-copy">
+            <p>To Mira and Theo,</p>
+            <p>Thirty years live in these pages — the walks home, the quiet yes, and every ordinary Tuesday between.</p>
+            <p>Thank you for showing what forever can look like, one soft morning at a time.</p>
+          </div>
+        </section>
+
+        <footer class="site-footer">
+          <p>Mira &amp; Theo · A Pearl Anniversary · Public demo</p>
+          <p>Music on this site is free-to-use (CC0).</p>
+        </footer>
+      </main>
+    </div>
+
+    <dialog class="archive-dialog" id="archive-dialog" aria-labelledby="archive-title">
+      <div class="dialog-top">
+        <div>
+          <p class="eyebrow">The full album</p>
+          <h2 id="archive-title">Archive</h2>
+        </div>
+        <div class="dialog-controls">
+          <label class="outline-button" for="memory-file-input">
+            Add a memory
+            <input id="memory-file-input" type="file" accept="image/*" hidden>
+          </label>
+          <button class="outline-button" id="archive-curate" type="button">Choose featured</button>
+          <button class="icon-button" id="archive-slideshow" type="button" aria-pressed="false" aria-label="Play the slideshow"><span id="archive-slideshow-icon" aria-hidden="true">▶</span></button>
+          <button class="icon-button" id="archive-close" type="button" data-close-dialog="archive-dialog" aria-label="Close archive">×</button>
+        </div>
+      </div>
+
+      <p class="archive-selection-status" id="archive-selection-status" role="status" aria-live="polite" hidden></p>
+
+      <div class="archive-thumbnails" id="archive-thumbnails" aria-label="Album thumbnails"></div>
+
+      <div class="archive-focus" id="archive-focus" hidden>
+        <button class="photo-hit-pad" id="archive-hit-pad" type="button" aria-hidden="true" tabindex="-1"></button>
+        <button class="nav-button previous" id="archive-previous" type="button" aria-label="Previous memory">←</button>
+        <figure id="archive-figure">
+          <img id="archive-image" src="/favicon.svg" alt="">
+          <figcaption id="archive-counter"></figcaption>
+        </figure>
+        <button class="nav-button next" id="archive-next" type="button" aria-label="Next memory">→</button>
+        <button class="icon-button icon-button--light focus-close" id="close-focus" type="button" aria-label="Back to the grid">×</button>
+      </div>
+    </dialog>
+
+    <dialog class="cinema-dialog" id="cinema-dialog" aria-labelledby="cinema-title">
+      <h2 class="screen-reader-status" id="cinema-title">The album, playing</h2>
+      <img id="cinema-image" src="/favicon.svg" alt="">
+      <button class="photo-hit-pad" id="cinema-hit-pad" type="button" aria-hidden="true" tabindex="-1"></button>
+      <div class="cinema-scrim" aria-hidden="true"></div>
+      <div class="cinema-top">
+        <p>Mira &amp; Theo · 1996–2026</p>
+        <div class="cinema-top-actions">
+          <button class="ghost-button ghost-button--small" id="cinema-play" type="button" aria-pressed="false">Pause</button>
+          <p class="cinema-counter" id="cinema-counter"></p>
+          <button class="icon-button icon-button--light" type="button" data-close-dialog="cinema-dialog" aria-label="Leave cinematic mode">×</button>
+        </div>
+      </div>
+      <button class="nav-button nav-button--light previous" id="cinema-previous" type="button" aria-label="Previous memory">←</button>
+      <button class="nav-button nav-button--light next" id="cinema-next" type="button" aria-label="Next memory">→</button>
+      <p class="cinema-caption">Memories kept for the album.</p>
+    </dialog>
+
+    <dialog class="story-dialog" id="story-dialog" aria-labelledby="story-dialog-title">
+      <h2 class="screen-reader-status" id="story-dialog-title">It&rsquo;s a Love Story</h2>
+      <div class="story-dialog-top">
+        <p>Mira &amp; Theo · 1996–2026</p>
+        <div class="story-rail" role="group" aria-label="Story acts">
+          <button type="button" data-story-act="0">First Glance</button>
+          <button type="button" data-story-act="1">Walking Home</button>
+          <button type="button" data-story-act="2">A Quiet Yes</button>
+          <button type="button" data-story-act="3">Making a Nest</button>
+          <button type="button" data-story-act="4">The Years Between</button>
+        </div>
+        <div class="story-dialog-top-actions">
+          <button class="ghost-button ghost-button--small" id="story-play" type="button" aria-pressed="false">Pause</button>
+          <p class="story-counter" id="story-counter"></p>
+          <button class="icon-button icon-button--light" type="button" data-close-dialog="story-dialog" aria-label="Close the story">×</button>
+        </div>
+      </div>
+      <div class="story-stage">
+        <img id="story-art" src="/favicon.svg" alt="" width="864" height="1152" decoding="async">
+        <button class="photo-hit-pad" id="story-hit-pad" type="button" aria-hidden="true" tabindex="-1"></button>
+        <button class="nav-button nav-button--light previous" id="story-previous" type="button" aria-label="Previous act">←</button>
+        <button class="nav-button nav-button--light next" id="story-next" type="button" aria-label="Next act">→</button>
+      </div>
+      <div class="story-dialog-copy">
+        <p class="eyebrow eyebrow--light" id="story-act-eyebrow"></p>
+        <h3 id="story-act-title"></h3>
+        <p class="story-narration" id="story-narration"></p>
+        <p class="story-closing" id="story-closing" hidden></p>
+      </div>
+    </dialog>
+
+    <dialog class="letter-dialog" id="letter-dialog" aria-labelledby="letter-dialog-title">
+      <div class="dialog-top">
+        <div>
+          <p class="eyebrow">A note for them</p>
+          <h2 id="letter-dialog-title">Add a letter</h2>
+        </div>
+        <button class="icon-button" type="button" data-close-dialog="letter-dialog" aria-label="Close letter editor">×</button>
+      </div>
+      <form id="letter-form">
+        <div class="letter-form-body">
+          <div class="draft-notice" id="letter-draft-notice" hidden>
+            <span>Draft restored.</span>
+            <button class="text-button" id="discard-letter-draft" type="button">Discard draft</button>
+          </div>
+          <label>Title <input name="title" maxlength="120" autocomplete="off" placeholder="What is this letter about?"></label>
+          <label>From <input name="author" maxlength="120" autocomplete="name" placeholder="Your name or a pen name"></label>
+          <label>Occasion <input name="occasion" maxlength="120" autocomplete="off" placeholder="Optional"></label>
+          <label>Your letter <textarea name="body" maxlength="6000" required placeholder="Say it plainly. Use placeholders only — this demo is shared."></textarea></label>
+          <p class="field-note">Plain text only · up to 6,000 characters · shared with every visitor</p>
+        </div>
+        <div class="dialog-actions">
+          <p class="form-status" id="letter-status" role="status" aria-live="polite"></p>
+          <div class="dialog-actions-end" id="letter-editor-actions">
+            <button class="text-button" id="letter-delete" type="button" hidden>Delete this letter</button>
+            <button class="outline-button" type="button" data-close-dialog="letter-dialog">Cancel</button>
+            <button class="solid-button" type="submit">Save letter</button>
+          </div>
+          <div class="letter-delete-confirm" id="letter-delete-panel" hidden>
+            <p>This letter will be gone for everyone. This cannot be undone.</p>
+            <div class="dialog-actions-end">
+              <button class="outline-button" id="letter-delete-cancel" type="button">Cancel</button>
+              <button class="solid-button" id="letter-delete-confirm" type="button">Delete letter</button>
+            </div>
+          </div>
+        </div>
+      </form>
+    </dialog>
+
+    <dialog class="letter-reader-dialog" id="letter-reader" aria-labelledby="letter-reader-title">
+      <div class="dialog-top">
+        <div>
+          <p class="eyebrow">A letter to keep</p>
+        </div>
+        <button class="icon-button" type="button" data-close-dialog="letter-reader" aria-label="Close letter">×</button>
+      </div>
+      <div class="letter-reader-body">
+        <p class="letter-meta" id="letter-reader-meta"></p>
+        <h2 class="letter-title" id="letter-reader-title"></h2>
+        <p class="letter-body" id="letter-reader-body"></p>
+      </div>
+      <button class="nav-button previous" id="letter-reader-previous" type="button" aria-label="Previous letter">←</button>
+      <button class="nav-button next" id="letter-reader-next" type="button" aria-label="Next letter">→</button>
+      <div class="letter-reader-footer dialog-actions">
+        <button class="letter-edit" id="letter-reader-edit" type="button">Edit this letter</button>
+      </div>
+    </dialog>
+
+    <p class="screen-reader-status" id="site-status" role="status" aria-live="polite"></p>
+    <audio id="site-audio" preload="auto" tabindex="-1" hidden></audio>
+  </body>
+</html>
